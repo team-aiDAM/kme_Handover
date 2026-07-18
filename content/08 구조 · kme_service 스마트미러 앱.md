@@ -1,5 +1,5 @@
 ---
-title: kme_service 스마트미러 앱
+title: 08 구조 · kme_service 스마트미러 앱
 type: architecture
 audience: 개발자
 status: 완료

@@ -1,5 +1,5 @@
 ---
-title: Training - 유튜브·내 영상·포메이션
+title: 03 여정 · Training - 유튜브·내 영상·포메이션
 type: journey
 audience: 전원 (비개발자 우선)
 status: 완료

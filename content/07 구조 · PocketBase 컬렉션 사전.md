@@ -1,5 +1,5 @@
 ---
-title: PocketBase 컬렉션 사전
+title: 07 구조 · PocketBase 컬렉션 사전
 type: reference
 audience: 개발자
 status: 완료

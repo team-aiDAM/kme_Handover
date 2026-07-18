@@ -1,5 +1,5 @@
 ---
-title: 8bitdo 미니조이스틱 조작키
+title: 15 부록 · 8bitdo 미니조이스틱 조작키
 type: appendix
 audience: 전원
 status: 완료

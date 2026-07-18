@@ -1,5 +1,5 @@
 ---
-title: Class - 강의와 이용권 구매
+title: 04 여정 · Class - 강의와 이용권 구매
 type: journey
 audience: 전원 (비개발자 우선)
 status: 완료
